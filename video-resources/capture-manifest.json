@@ -1,0 +1,101 @@
+{
+  "source": "https://cubeshot-clone.embarko.app",
+  "capturedAt": "2026-12-03T15:20:21.986Z",
+  "width": 1920,
+  "height": 1080,
+  "capture": "Actual browser interaction with the live app; automated camera and gameplay input in private bot rooms.",
+  "shots": [
+    {
+      "name": "01-main-menu",
+      "start": 7.9679842,
+      "end": 20.196471300000002,
+      "duration": 12.228487100000002
+    },
+    {
+      "name": "02-class-selection",
+      "start": 20.199949500000002,
+      "end": 160.0438288,
+      "duration": 139.8438793
+    },
+    {
+      "name": "03-global-leaderboard",
+      "start": 160.0507953,
+      "end": 190.15565159999997,
+      "duration": 30.104856299999966
+    },
+    {
+      "name": "04-settings",
+      "start": 190.1571338,
+      "end": 226.81981399999998,
+      "duration": 36.66268019999998
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "01-main-menu",
+      "file": "screenshots/01-main-menu.png",
+      "at": 13.596353500000001
+    },
+    {
+      "name": "02-classes-overview",
+      "file": "screenshots/02-classes-overview.png",
+      "at": 42.17380349999999
+    },
+    {
+      "name": "class-soldier",
+      "file": "screenshots/class-soldier.png",
+      "at": 70.2422712
+    },
+    {
+      "name": "class-hitman",
+      "file": "screenshots/class-hitman.png",
+      "at": 81.4620018
+    },
+    {
+      "name": "class-fighter",
+      "file": "screenshots/class-fighter.png",
+      "at": 90.0885536
+    },
+    {
+      "name": "class-gunner",
+      "file": "screenshots/class-gunner.png",
+      "at": 106.5299028
+    },
+    {
+      "name": "class-shotty",
+      "file": "screenshots/class-shotty.png",
+      "at": 116.6942661
+    },
+    {
+      "name": "class-pirate",
+      "file": "screenshots/class-pirate.png",
+      "at": 133.17883170000002
+    },
+    {
+      "name": "03-account-and-global-leaderboard",
+      "file": "screenshots/03-account-and-global-leaderboard.png",
+      "at": 168.28188089999998
+    },
+    {
+      "name": "03-global-leaderboard-detail",
+      "file": "screenshots/03-global-leaderboard-detail.png",
+      "at": 178.2233087
+    },
+    {
+      "name": "04-graphics-settings",
+      "file": "screenshots/04-graphics-settings.png",
+      "at": 215.384924
+    },
+    {
+      "name": "05-server-browser",
+      "file": "screenshots/05-server-browser.png",
+      "at": 234.35037169999998
+    },
+    {
+      "name": "06-custom-room-bots-enabled",
+      "file": "screenshots/06-custom-room-bots-enabled.png",
+      "at": 267.8859684
+    }
+  ],
+  "errors": []
+}
